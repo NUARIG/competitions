@@ -6,6 +6,14 @@
 
 %ul.accordion{"data-accordion" => "", "data-allow-all-closed" => "true", "data-multi-expand" => "false"}
   %li.accordion-item.is-active{"data-accordion-item" => ""}
+    %a.accordion-title{:href => "#"} 1.22.5 (December 22, 2026)
+    .accordion-content{"data-tab-content" => ""}
+      %ul
+        %li
+          Gem and package maintenance
+          #{github_issue_link(issue: 1197)},
+          #{github_issue_link(issue: 1198)}
+  %li.accordion-item{"data-accordion-item" => ""}
     %a.accordion-title{:href => "#"} 1.22.4 (November 12, 2026)
     .accordion-content{"data-tab-content" => ""}
       %ul
