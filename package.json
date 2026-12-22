@@ -16,15 +16,18 @@
     "@rails/activestorage": "^6.0.0",
     "@rails/request.js": "^0.0.8",
     "@rails/ujs": "^6.0.0",
-    "esbuild": "^0.13.12",
+    "esbuild": "0.25.0",
     "foundation-sites": "6.9.0",
     "jquery": "^3.6.0",
     "jquery_nested_form": "^0.3.3",
     "motion-ui": "2.0.3",
     "select2": "^4.1.0-rc.0",
     "tom-select": "^2.2.2",
-    "trix": "2.1.18",
+    "trix": "2.1.21",
     "what-input": "^5.2.12"
+  },
+  "resolutions": {
+    "dompurify": "3.5.1"
   },
   "scripts": {
     "build": "esbuild app/javascript/*.* --bundle --outdir=app/assets/builds"
