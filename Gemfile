@@ -75,7 +75,7 @@ gem 'nokogiri', '~> 1.19.7', force_ruby_platform: true
 group :development, :test do
   gem 'awesome_print'
   gem 'byebug',       platforms: %i[mri mingw x64_mingw]
-  gem 'puma',         '~> 7.2.1'
+  gem 'puma',         '~> 7.2.3'
   gem 'rspec-rails',  '~> 6.1.3'
   gem 'webrick',      '1.8.2'
 end
